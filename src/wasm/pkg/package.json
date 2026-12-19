@@ -1,0 +1,17 @@
+{
+  "name": "pdf-wasm",
+  "type": "module",
+  "description": "Procesamiento de imágenes y texto en WebAssembly para Pliego",
+  "version": "0.1.0",
+  "license": "MIT",
+  "files": [
+    "pdf_wasm_bg.wasm",
+    "pdf_wasm.js",
+    "pdf_wasm.d.ts"
+  ],
+  "main": "pdf_wasm.js",
+  "types": "pdf_wasm.d.ts",
+  "sideEffects": [
+    "./snippets/*"
+  ]
+}

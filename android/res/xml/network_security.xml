@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config>
+    <!-- Ollama can use a user-selected private IPv4 address. AiTransport
+         restricts HTTP to those addresses, port 11434 and four API paths.
+         WebView's own network requests are blocked in MainActivity. -->
+    <base-config cleartextTrafficPermitted="true" />
+</network-security-config>

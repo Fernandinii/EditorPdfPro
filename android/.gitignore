@@ -1,0 +1,6 @@
+.signing/
+.build/
+*.keystore
+*.jks
+*.p12
+*.idsig
